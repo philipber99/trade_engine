@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+    <link rel="icon" href="data:," />
+    <title>Trade Engine · Operator Console Demo</title>
+    <link rel="stylesheet" href="./assets/console.css" />
+    <script type="module" src="./assets/console.js"></script>
+  </head>
+  <body>
+    <p class="demo-banner">Demonstration -- Not Actual Data</p>
+    <header>
+      <div class="mast">
+        <div class="identity">
+          <span class="brand-mark" aria-hidden="true">∿</span><strong>Trade Engine</strong
+          ><span class="brand-sub">Operator Console</span>
+        </div>
+        <div class="session">
+          <span id="connection" class="status">Connecting</span><span id="actor"></span>
+        </div>
+      </div>
+      <nav id="tabs" aria-label="Console panels"></nav>
+    </header>
+    <main>
+      <div class="context">
+        <div>
+          <span class="caption" id="account">Account</span>
+          <h1 id="title">Account Overview</h1>
+        </div>
+        <div class="tools">
+          <label id="scope-label"
+            >Scope
+            <select id="scope" aria-label="Scope"></select></label
+          ><button id="refresh" type="button">Refresh</button>
+        </div>
+      </div>
+      <p role="status" aria-live="polite" id="notice" hidden></p>
+      <div id="content" aria-live="off"></div>
+      <footer><span id="asof"></span><span id="time-zone"></span></footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-body"></div>
+      <div id="dialog-actions" class="actions"></div>
+    </dialog>
+  </body>
+</html>
